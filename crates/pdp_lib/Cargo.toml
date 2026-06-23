@@ -1,0 +1,11 @@
+[package]
+name = "libpdp"
+version = "0.0.1"
+edition = "2024"
+authors = ["Michael Bohn <spaceodyssey@gmx.de>"]
+
+[lib]
+name = "libpdp"
+path = "src/lib.rs"
+
+[dependencies]
